@@ -1,0 +1,1 @@
+Express is a JS library to work with Node applications.
