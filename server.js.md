@@ -1,4 +1,4 @@
-# Server.js
+# Server
 
 The main server file holds the [[Express|express]] application with multiple [NPM](https://www.npmjs.com) modules to manage our application. The main configuration is:
 
