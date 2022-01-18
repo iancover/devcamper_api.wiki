@@ -1,5 +1,0 @@
-### Server
-
-***
-
-[[Home|home-wiki]]
