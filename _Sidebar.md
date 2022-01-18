@@ -6,7 +6,7 @@ Dependencies
 * [[Helmet|Helmet]]
 * [[Colors|Colors]]
 
-Routes
+[[Routes|Routes]]
 * [[auth|Auth Routes]] 
 * [[bootcamps|Bootcamps Routes]]
 * [[courses|Courses Routes]] 
