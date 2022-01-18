@@ -1,6 +1,5 @@
-# [Morgan](https://www.npmjs.com/package/morgan)
+# [morgan](https://www.npmjs.com/package/morgan)
 
-***
 An [NPM](https://www.npmjs.com) middleware module to log application activity to the console. For example in this app we configure this dependency to log when in development stage:
 
 ```javascript
