@@ -14,7 +14,7 @@ const server = app.listen(
 ```
 
 ***
-## Module Dependencies
+## App Dependencies
 * [[Express|express]] 
 * [[Path|path]]
 * [[Dotenv|dotenv]] 
