@@ -1,4 +1,4 @@
-Dependencies
+NPM Packages
 * [[Express|express]] 
 * [[Path|path]]
 * [[Dotenv|dotenv]] 
