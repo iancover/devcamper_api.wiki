@@ -1,1 +1,1 @@
-[Home](https://github.com/iancover/devcamper_api/wiki) | About
+[[Home|DevCamper]] | About
