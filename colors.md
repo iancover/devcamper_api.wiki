@@ -6,8 +6,9 @@ An [NPM](https://www.npmjs.com) module for coloring the console output created b
 ```javascript
 const colors = require('colors')
 
+const PORT = process.env.PORT || 5000
 const server = app.listen(
-  process.env.PORT, 
-  console.log(`Server running in ${process.env.NODE_ENV} mode on port ${PORT}`.yellow.bold)
+  PORT, 
+  console.log(`Server running in port: ${PORT}`.yellow.bold)
 );
 ```
